@@ -47,23 +47,6 @@ B.E. in Computer Science (IoT, Blockchain & Cybersecurity), BMS College of Engin
 | **[ParkSight AI](https://parksight-gridlock-live.vercel.app/)** · [code](https://github.com/rxxj25/GRIDLOCK-HACKATHON-PARKSIGHT-AI) | Turns 298K+ parking violation records into ranked congestion hotspots and reports | React, Leaflet, Chart.js, Web Workers |
 | **[MY YACHT](https://my-yacht-fawn.vercel.app)** · [code](https://github.com/rxxj25/MY-YACHT) | Yacht discovery site with membership flows and an autosaving enquiry system | React 19, Express, PostgreSQL |
 
-## 🌍 Open source
-
-**13 pull requests merged** into other people's projects (as of 25 December 2026). [See them all →](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Arxxj25+-user%3Arxxj25&type=pullrequests)
-
-| Project | Merged work |
-|---|---|
-| **Apache Iceberg (Python)** | [Keep infinite float literals through JSON](https://github.com/apache/iceberg-python/pull/4989) · [Wrap DynamoDB paging errors](https://github.com/apache/iceberg-python/pull/5021) |
-| **Mistral AI** `mistral-common` | [Find control tokens at the start of a split](https://github.com/mistralai/mistral-common/pull/582) · [Parse base64 data URLs correctly](https://github.com/mistralai/mistral-common/pull/586) |
-| **OpenTelemetry** (Kotlin) | [Treat an empty schema URL as unset](https://github.com/open-telemetry/opentelemetry-kotlin/pull/1983) |
-| **Cowrie** (security honeypot) | [Fix a `ulimit -c` crash](https://github.com/cowrie/cowrie/pull/40932) |
-| **atlassian-python-api** | Pagination and query fixes: [1806](https://github.com/atlassian-api/atlassian-python-api/pull/1806) · [1807](https://github.com/atlassian-api/atlassian-python-api/pull/1807) · [1810](https://github.com/atlassian-api/atlassian-python-api/pull/1810) · [1811](https://github.com/atlassian-api/atlassian-python-api/pull/1811) |
-| **AsyncAPI** `diff` | [Stop overrides leaking into later diffs](https://github.com/asyncapi/diff/pull/234) |
-| **Medplum** (healthcare platform) | [Handle invalid HL7 date/time values](https://github.com/medplum/medplum/pull/11966) |
-| **NucliaDB** | [Fix label handling in training generators](https://github.com/nuclia/nucliadb/pull/4077) |
-
-<sub>I also have pull requests <b>open and awaiting review</b> in projects from Microsoft, Google, AWS, Databricks, Keras and others: <a href="https://github.com/search?q=is%3Apr+is%3Aopen+author%3Arxxj25+-user%3Arxxj25&type=pullrequests">view open pull requests</a>.</sub>
-
 ## 🏆 Achievements
 
 - **AIR 1**, NatWest Hack4aCause 2025 (national fintech hackathon)
