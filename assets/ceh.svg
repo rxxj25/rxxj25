@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 340" role="img" aria-label="Certified Ethical Hacker, EC-Council">
+<g font-family="ui-monospace,Menlo,Consolas,monospace" text-anchor="middle">
+<path d="M170 12L314 92V248L170 328L26 248V92Z" fill="#0b0221" stroke="#00f0ff" stroke-width="8"/>
+<path d="M140 92v-14a30 30 0 0 1 60 0v14" fill="none" stroke="#fcee0a" stroke-width="10"/>
+<rect x="126" y="90" width="88" height="54" rx="8" fill="#fcee0a"/><circle cx="170" cy="112" r="9" fill="#0b0221"/><path d="M166 116h8v16h-8z" fill="#0b0221"/>
+<text x="170" y="206" fill="#fff" font-size="60" font-weight="800">C|EH</text>
+<text x="170" y="240" fill="#ff2bd6" font-size="20">CERTIFIED ETHICAL</text><text x="170" y="264" fill="#ff2bd6" font-size="20">HACKER</text>
+<text x="170" y="294" fill="#00f0ff" font-size="16">EC-COUNCIL</text></g></svg>
