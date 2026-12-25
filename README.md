@@ -18,7 +18,7 @@ B.E. in Computer Science (IoT, Blockchain & Cybersecurity), BMS College of Engin
 <table>
 <tr>
 <td align="center" width="33%"><img src="https://images.credly.com/size/340x340/images/0e284c3f-5164-4b21-8660-0d84737941bc/image.png" width="150" alt="AWS Certified Solutions Architect Associate badge"><br><b>AWS Certified<br>Solutions Architect – Associate</b></td>
-<td align="center" width="33%"><img src="assets/ceh.svg" width="150" alt="Certified Ethical Hacker"><br><b>Certified Ethical Hacker<br>(CEH) – EC-Council</b></td>
+<td align="center" width="33%"><img src="assets/ceh-logo.svg" width="150" alt="Certified Ethical Hacker"><br><b>Certified Ethical Hacker<br>(CEH) – EC-Council</b></td>
 <td align="center" width="33%"><img src="https://images.credly.com/size/340x340/images/be8fcaeb-c769-4858-b567-ffaaa73ce8cf/image.png" width="150" alt="Microsoft Azure Fundamentals badge"><br><b>Microsoft Certified:<br>Azure Fundamentals (AZ-900)</b></td>
 </tr>
 </table>
