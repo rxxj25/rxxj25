@@ -1,7 +1,7 @@
 <img src="assets/banner.svg" width="100%" alt="Rajdeep Bandyopadhaya, software engineer: AI/ML, cloud and security">
 
 <p align="center">
-  <a href="https://rxxj25.github.io/Threejs-CC-portfolio/"><img src="https://img.shields.io/badge/PORTFOLIO-0b0221?style=for-the-badge&logo=githubpages&logoColor=00f0ff" alt="Portfolio"></a>
+  <a href="https://rxxj25.github.io/Threejs-CC-portfolio/"><img src="https://img.shields.io/badge/PORTFOLIO-0b0221?style=for-the-badge" alt="Portfolio"></a>
   <a href="https://linkedin.com/in/rajdeep-bandyopadhaya-833a21249"><img src="https://img.shields.io/badge/LINKEDIN-0b0221?style=for-the-badge" alt="LinkedIn"></a>
   <a href="mailto:rajdeep04@icloud.com"><img src="https://img.shields.io/badge/EMAIL-0b0221?style=for-the-badge&logo=icloud&logoColor=ff2bd6" alt="Email"></a>
   <a href="https://www.geeksforgeeks.org/profile/rajdeybjp"><img src="https://img.shields.io/badge/GEEKSFORGEEKS-0b0221?style=for-the-badge&logo=geeksforgeeks&logoColor=fcee0a" alt="GeeksforGeeks"></a>
