@@ -67,8 +67,8 @@ B.E. in Computer Science (IoT, Blockchain & Cybersecurity), BMS College of Engin
 ## 🏆 Achievements
 
 - **AIR 1**, NatWest Hack4aCause 2025 (national fintech hackathon)
-- **418/420**, Amazon ML Summer School, selected from 100,000+ applicants
+- **TOP 13**,Observe AI hackathon 2025
 - **Top 300 globally**, Atlassian Codegeist 2025
-- **Rank 447**, Amazon ML Challenge
+
 
 <p align="center"><code>&gt; open to software engineering roles · let's connect_</code></p>
