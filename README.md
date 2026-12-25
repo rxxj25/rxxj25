@@ -39,14 +39,6 @@ B.E. in Computer Science (IoT, Blockchain & Cybersecurity), BMS College of Engin
 
 **AI**: LLMs · RAG · text embeddings · semantic retrieval · agentic AI · Langflow
 
-## 🚀 Top projects
-
-| Project | What it does | Built with |
-|---|---|---|
-| **[MaidHire](https://maidhire-ai-recruitment-website.vercel.app)** · [code](https://github.com/rxxj25/MAIDHIRE-AI-RECRUITMENT-WEBSITE) | Recruitment platform for UAE and Saudi Arabia with a RAG chatbot and an AI voice receptionist | React, TypeScript, Fastify, PostgreSQL, Gemini |
-| **[ParkSight AI](https://parksight-gridlock-live.vercel.app/)** · [code](https://github.com/rxxj25/GRIDLOCK-HACKATHON-PARKSIGHT-AI) | Turns 298K+ parking violation records into ranked congestion hotspots and reports | React, Leaflet, Chart.js, Web Workers |
-| **[MY YACHT](https://my-yacht-fawn.vercel.app)** · [code](https://github.com/rxxj25/MY-YACHT) | Yacht discovery site with membership flows and an autosaving enquiry system | React 19, Express, PostgreSQL |
-
 ## 🏆 Achievements
 
 - **AIR 1**, NatWest Hack4aCause 2025 (national fintech hackathon)
