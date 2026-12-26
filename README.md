@@ -46,4 +46,4 @@ B.E. in Computer Science (IoT, Blockchain & Cybersecurity), BMS College of Engin
 - **Top 300 globally**, Atlassian Codegeist 2025
 
 
-<p align="center"><code>&gt; open to software engineering roles · let's connect_</code></p>
+
