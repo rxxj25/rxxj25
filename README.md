@@ -37,6 +37,9 @@ B.E. in Computer Science (IoT, Blockchain & Cybersecurity), BMS College of Engin
 **Data**<br>
 <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,dynamodb&theme=dark" alt="PostgreSQL, MySQL, MongoDB, DynamoDB"> &nbsp; also Oracle SQL, Databricks, Snowflake
 
+**Machine learning and deep learning**<br>
+<img src="https://skillicons.dev/icons?i=sklearn,tensorflow,keras,pytorch&theme=dark" alt="scikit-learn, TensorFlow, Keras, PyTorch"> &nbsp; also pandas, NumPy, XGBoost, LightGBM, NLTK
+
 **AI**: LLMs · RAG · text embeddings · semantic retrieval · agentic AI · Langflow
 
 ## 🏆 Achievements
